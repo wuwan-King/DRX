@@ -1,0 +1,5 @@
+{
+  "name": "TD16 钢晶粒生长模拟器",
+  "description": "基于 TD16 钢本构方程的动态、静态及亚动态再结晶 (DRX/SRX/MDRX) 动力学实时模拟器。可视化不同温度和应变速率下的晶粒尺寸演变。",
+  "requestFramePermissions": []
+}
